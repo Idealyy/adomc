@@ -1,0 +1,6 @@
+[
+  { "id": "brand_a", "name": "CeramicMaster", "prix": 25, "delai": 3, "poids": 280, "qualite": 88, "durabilite": 85, "design": 90 },
+  { "id": "brand_b", "name": "BohoMug",        "prix": 18, "delai": 5, "poids": 220, "qualite": 70, "durabilite": 65, "design": 82 },
+  { "id": "brand_c", "name": "LuxeCup",        "prix": 55, "delai": 1, "poids": 310, "qualite": 95, "durabilite": 92, "design": 97 },
+  { "id": "brand_d", "name": "EcoBrew",        "prix": 12, "delai": 7, "poids": 190, "qualite": 60, "durabilite": 55, "design": 68 }
+]
